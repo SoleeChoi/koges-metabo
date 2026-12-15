@@ -1,0 +1,18 @@
+# KoGES 원자료와 가공 데이터는 자료 이용 서약상 git에 올리지 않음
+data/raw/*
+data/processed/*
+data/external/*
+!data/**/.gitkeep
+resources/codebook/*
+!resources/codebook/.gitkeep
+# 개인 단위 예측값이 들어갈 수 있는 결과물
+results/*
+!results/.gitkeep
+# 파이썬/환경
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# CatBoost가 학습 중 만드는 기록 폴더
+catboost_info/
+.DS_Store
