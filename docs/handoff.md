@@ -44,8 +44,9 @@
 - KoGES_지식행렬_STITCH.csv: 135×135. 행·열 이름 = 대사체 파일 열 이름. STITCH v5 `chemical_chemical.links.detailed.v5.0.tsv.gz`의 combined_score/1000, 0.15 미만 버림, 대각선 0.
 - 연결된 대사체 41개, 498쌍. 나머지 94개(PC, SM 전부, lysoPC 6개, 일부 아실카르니틴)는 0.
 - 규칙: MetaboLM과 같이 입체이성질체를 합친 번호(CIDm)끼리의 점수. 단 C0, C4, C5, Ac-Orn, ADMA, lysoPC a C18:0은 STITCH에 CIDs로만 있어 그 번호의 점수로 보완(58쌍).
-- 검증: MetaboLM 행렬과 겹치는 55쌍 중 44쌍 정확히 일치. 나머지 11쌍은 MetaboLM 행렬의 글루타민/글리신 행이 뒤섞인 것으로 보임(원인 불명).
+- 검증: MetaboLM 행렬과 겹치는 55쌍 중 44쌍 정확히 일치. 나머지 11쌍은 MetaboLM 행렬의 오류로 확인(2026-12-20): 글리신 값 일부(상대 CID가 750보다 큰 쌍)가 글루타민 칸에 덮어써지고 글리신 칸은 0. 우리 값은 55쌍 모두 STITCH 원본과 같음. 자세한 내용은 docs/kogo_results.md 2단계.
 - KoGES_대사체_STITCH_연결표.csv: 대사체별 PubChem CID, 반영 여부, 비고.
+- (2026-12-20) KOGO 보완 작업에서 135개 전체를 다시 매핑하고 CID를 검증했다: resources/knowledge_matrix/KoGES_STITCH_매핑_전략별.csv, docs/kogo_results.md 4단계. 위 행렬과 연결표는 그 전 번호(예: C0 CIDs00010917)로 만든 것이며, 5단계에서 새 매핑으로 다시 만든다.
 - 재현 스크립트: src/build_knowledge_matrix.py (2026-12-15 경로 수정. 다시 만든 행렬이 저장된 파일과 똑같음을 확인).
 - STITCH는 2015년 이후 업데이트 없음(unsupported). 학술 이용은 무료. 한계로 명시하고, 추후 KEGG 기반 행렬로 교차 확인 예정.
 
