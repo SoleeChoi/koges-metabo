@@ -1,0 +1,406 @@
+﻿대사체,계열,전략,pubchem_cid,stitch_id,chosen_cid,n_all,n400,n700,in_chemchem,note
+C0,아실카르니틴,strict,10917,CIDm00000085,10917,317,38,25,True,PubChem 이름 검색어: 'L-Carnitine' → CID 10917(기존 연결표 CID 10917와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C0,아실카르니틴,class,10917,CIDm00000085,10917,317,38,25,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Carnitine' → CID 10917(기존 연결표 CID 10917와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C0,아실카르니틴,species,10917,CIDm00000085,10917,317,38,25,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Carnitine' → CID 10917(기존 연결표 CID 10917와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C14:1,아실카르니틴,strict,22833575,CIDm22833575,22833575,0,0,0,True,PubChem 이름 검색어: 'cis-5-tetradecenoylcarnitine'
+C14:1,아실카르니틴,class,22833575,CIDm22833575,22833575,0,0,0,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'cis-5-tetradecenoylcarnitine'
+C14:1,아실카르니틴,species,22833575,CIDm22833575,22833575,0,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'cis-5-tetradecenoylcarnitine'
+C14:2,아실카르니틴,strict,71464539,,,0,0,0,False,"PubChem 이름 검색어: '(5Z,8Z)-tetradecadienoylcarnitine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+C14:2,아실카르니틴,class,71464539,,,0,0,0,False,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: '(5Z,8Z)-tetradecadienoylcarnitine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+C14:2,아실카르니틴,species,71464539,,,0,0,0,False,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: '(5Z,8Z)-tetradecadienoylcarnitine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+C16,아실카르니틴,strict,461,CIDm00000461,461,100,6,5,True,PubChem 이름 검색어: 'Palmitoylcarnitine' → CID 461(기존 연결표 CID 461와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C16,아실카르니틴,class,461,CIDm00000461,461,100,6,5,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Palmitoylcarnitine' → CID 461(기존 연결표 CID 461와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C16,아실카르니틴,species,461,CIDm00000461,461,100,6,5,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Palmitoylcarnitine' → CID 461(기존 연결표 CID 461와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C18,아실카르니틴,strict,6426855,CIDm00005282,6426855,51,0,0,True,PubChem 이름 검색어: 'stearoylcarnitine'
+C18,아실카르니틴,class,6426855,CIDm00005282,6426855,51,0,0,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'stearoylcarnitine'
+C18,아실카르니틴,species,6426855,CIDm00005282,6426855,51,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'stearoylcarnitine'
+C18:1,아실카르니틴,strict,6441392,CIDm00166951,6441392,29,2,0,True,PubChem 이름 검색어: 'oleoylcarnitine'
+C18:1,아실카르니틴,class,6441392,CIDm00166951,6441392,29,2,0,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'oleoylcarnitine'
+C18:1,아실카르니틴,species,6441392,CIDm00166951,6441392,29,2,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'oleoylcarnitine'
+C18:2,아실카르니틴,strict,6450015,CIDm03082451,6450015,24,1,0,True,PubChem 이름 검색어: 'linoleoylcarnitine'
+C18:2,아실카르니틴,class,6450015,CIDm03082451,6450015,24,1,0,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'linoleoylcarnitine'
+C18:2,아실카르니틴,species,6450015,CIDm03082451,6450015,24,1,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'linoleoylcarnitine'
+C2,아실카르니틴,strict,7045767;1,CIDm00000001,7045767,114,13,9,True,PubChem 이름 검색어: 'Acetylcarnitine' → CID 7045767(기존 연결표 CID 1와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C2,아실카르니틴,class,7045767;1,CIDm00000001,7045767,114,13,9,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Acetylcarnitine' → CID 7045767(기존 연결표 CID 1와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C2,아실카르니틴,species,7045767;1,CIDm00000001,7045767,114,13,9,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Acetylcarnitine' → CID 7045767(기존 연결표 CID 1와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C3,아실카르니틴,strict,107738,CIDm00107738,107738,71,6,1,True,PubChem 이름 검색어: 'Propionylcarnitine' → CID 107738(기존 연결표 CID 107738와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C3,아실카르니틴,class,107738,CIDm00107738,107738,71,6,1,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Propionylcarnitine' → CID 107738(기존 연결표 CID 107738와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C3,아실카르니틴,species,107738,CIDm00107738,107738,71,6,1,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Propionylcarnitine' → CID 107738(기존 연결표 CID 107738와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C4,아실카르니틴,strict,213144,CIDm00213114,213144,57,1,1,True,PubChem 이름 검색어: 'Butyrylcarnitine' → CID 213144(기존 연결표 CID 213144와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C4,아실카르니틴,class,213144,CIDm00213114,213144,57,1,1,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Butyrylcarnitine' → CID 213144(기존 연결표 CID 213144와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C4,아실카르니틴,species,213144,CIDm00213114,213144,57,1,1,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Butyrylcarnitine' → CID 213144(기존 연결표 CID 213144와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C5,아실카르니틴,strict,169235;6426851,CIDm00169235,6426851,106,3,0,True,PubChem 이름 검색어: 'Isovalerylcarnitine' → CID 169235(기존 연결표 CID 6426851와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C5,아실카르니틴,class,169235;6426851,CIDm00169235,6426851,106,3,0,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Isovalerylcarnitine' → CID 169235(기존 연결표 CID 6426851와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C5,아실카르니틴,species,169235;6426851,CIDm00169235,6426851,106,3,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Isovalerylcarnitine' → CID 169235(기존 연결표 CID 6426851와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C7-DC,아실카르니틴,strict,91825721,,,0,0,0,False,PubChem 이름 검색어: 'pimelylcarnitine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+C7-DC,아실카르니틴,class,91825721,,,0,0,0,False,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'pimelylcarnitine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+C7-DC,아실카르니틴,species,91825721,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'pimelylcarnitine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+C8,아실카르니틴,strict,123701,CIDm00123701,123701,96,2,2,True,PubChem 이름 검색어: 'Octanoylcarnitine' → CID 123701(기존 연결표 CID 123701와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C8,아실카르니틴,class,123701,CIDm00123701,123701,96,2,2,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Octanoylcarnitine' → CID 123701(기존 연결표 CID 123701와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+C8,아실카르니틴,species,123701,CIDm00123701,123701,96,2,2,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Octanoylcarnitine' → CID 123701(기존 연결표 CID 123701와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Ala,아미노산,strict,5950;602,CIDm00000602,5950,1463,366,194,True,"PubChem 이름 검색어: 'L-Alanine' → CID 5950(기존 연결표 CID 602, 5950와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ala,아미노산,class,5950;602,CIDm00000602,5950,1463,366,194,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Alanine' → CID 5950(기존 연결표 CID 602, 5950와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ala,아미노산,species,5950;602,CIDm00000602,5950,1463,366,194,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Alanine' → CID 5950(기존 연결표 CID 602, 5950와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Arg,아미노산,strict,6322;232,CIDm00000232,6322,1504,438,290,True,"PubChem 이름 검색어: 'L-Arginine' → CID 6322(기존 연결표 CID 232, 6322와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Arg,아미노산,class,6322;232,CIDm00000232,6322,1504,438,290,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Arginine' → CID 6322(기존 연결표 CID 232, 6322와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Arg,아미노산,species,6322;232,CIDm00000232,6322,1504,438,290,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Arginine' → CID 6322(기존 연결표 CID 232, 6322와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Asn,아미노산,strict,6267;236,CIDm00000236,6267,722,118,87,True,"PubChem 이름 검색어: 'L-Asparagine' → CID 6267(기존 연결표 CID 236, 6267와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Asn,아미노산,class,6267;236,CIDm00000236,6267,722,118,87,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Asparagine' → CID 6267(기존 연결표 CID 236, 6267와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Asn,아미노산,species,6267;236,CIDm00000236,6267,722,118,87,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Asparagine' → CID 6267(기존 연결표 CID 236, 6267와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Asp,아미노산,strict,5960;424,CIDm00000424,5960,1011,241,171,True,"PubChem 이름 검색어: 'L-Aspartic acid' → CID 5960(기존 연결표 CID 424, 5960와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Asp,아미노산,class,5960;424,CIDm00000424,5960,1011,241,171,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Aspartic acid' → CID 5960(기존 연결표 CID 424, 5960와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Asp,아미노산,species,5960;424,CIDm00000424,5960,1011,241,171,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Aspartic acid' → CID 5960(기존 연결표 CID 424, 5960와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Cit,아미노산,strict,9750;833,CIDm00000833,9750,479,43,30,True,"PubChem 이름 검색어: 'L-Citrulline' → CID 9750(기존 연결표 CID 833, 9750와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Cit,아미노산,class,9750;833,CIDm00000833,9750,479,43,30,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Citrulline' → CID 9750(기존 연결표 CID 833, 9750와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Cit,아미노산,species,9750;833,CIDm00000833,9750,479,43,30,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Citrulline' → CID 9750(기존 연결표 CID 833, 9750와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Gln,아미노산,strict,5961;738,CIDm00000738,5961,1738,251,134,True,"PubChem 이름 검색어: 'L-Glutamine' → CID 5961(기존 연결표 CID 738, 5961와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Gln,아미노산,class,5961;738,CIDm00000738,5961,1738,251,134,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Glutamine' → CID 5961(기존 연결표 CID 738, 5961와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Gln,아미노산,species,5961;738,CIDm00000738,5961,1738,251,134,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Glutamine' → CID 5961(기존 연결표 CID 738, 5961와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Glu,아미노산,strict,33032;611,CIDm00000611,33032,1340,695,568,True,"PubChem 이름 검색어: 'L-Glutamic acid' → CID 33032(기존 연결표 CID 611, 33032와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Glu,아미노산,class,33032;611,CIDm00000611,33032,1340,695,568,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Glutamic acid' → CID 33032(기존 연결표 CID 611, 33032와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Glu,아미노산,species,33032;611,CIDm00000611,33032,1340,695,568,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Glutamic acid' → CID 33032(기존 연결표 CID 611, 33032와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Gly,아미노산,strict,750,CIDm00000750,750,1463,325,183,True,PubChem 이름 검색어: 'Glycine' → CID 750(기존 연결표 CID 750와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Gly,아미노산,class,750,CIDm00000750,750,1463,325,183,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Glycine' → CID 750(기존 연결표 CID 750와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Gly,아미노산,species,750,CIDm00000750,750,1463,325,183,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Glycine' → CID 750(기존 연결표 CID 750와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+His,아미노산,strict,6274;773,CIDm00000773,6274,884,152,97,True,"PubChem 이름 검색어: 'L-Histidine' → CID 6274(기존 연결표 CID 773, 6274와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+His,아미노산,class,6274;773,CIDm00000773,6274,884,152,97,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Histidine' → CID 6274(기존 연결표 CID 773, 6274와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+His,아미노산,species,6274;773,CIDm00000773,6274,884,152,97,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Histidine' → CID 6274(기존 연결표 CID 773, 6274와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ile,아미노산,strict,6306;791,CIDm00000791,6306,562,127,106,True,"PubChem 이름 검색어: 'L-Isoleucine' → CID 6306(기존 연결표 CID 791, 6306와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ile,아미노산,class,6306;791,CIDm00000791,6306,562,127,106,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Isoleucine' → CID 6306(기존 연결표 CID 791, 6306와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ile,아미노산,species,6306;791,CIDm00000791,6306,562,127,106,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Isoleucine' → CID 6306(기존 연결표 CID 791, 6306와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Leu,아미노산,strict,6106;857,CIDm00000857,6106,1647,282,116,True,"PubChem 이름 검색어: 'L-Leucine' → CID 6106(기존 연결표 CID 857, 6106와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Leu,아미노산,class,6106;857,CIDm00000857,6106,1647,282,116,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Leucine' → CID 6106(기존 연결표 CID 857, 6106와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Leu,아미노산,species,6106;857,CIDm00000857,6106,1647,282,116,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Leucine' → CID 6106(기존 연결표 CID 857, 6106와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Lys,아미노산,strict,5962;866,CIDm00000866,5962,2431,580,281,True,"PubChem 이름 검색어: 'L-Lysine' → CID 5962(기존 연결표 CID 866, 5962와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Lys,아미노산,class,5962;866,CIDm00000866,5962,2431,580,281,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Lysine' → CID 5962(기존 연결표 CID 866, 5962와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Lys,아미노산,species,5962;866,CIDm00000866,5962,2431,580,281,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Lysine' → CID 5962(기존 연결표 CID 866, 5962와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Met,아미노산,strict,6137;876,CIDm00000876,6137,1082,193,127,True,"PubChem 이름 검색어: 'L-Methionine' → CID 6137(기존 연결표 CID 876, 6137와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Met,아미노산,class,6137;876,CIDm00000876,6137,1082,193,127,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Methionine' → CID 6137(기존 연결표 CID 876, 6137와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Met,아미노산,species,6137;876,CIDm00000876,6137,1082,193,127,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Methionine' → CID 6137(기존 연결표 CID 876, 6137와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Orn,아미노산,strict,6262;389,CIDm00000389,6262,462,188,170,True,"PubChem 이름 검색어: 'L-Ornithine' → CID 6262(기존 연결표 CID 389, 6262와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Orn,아미노산,class,6262;389,CIDm00000389,6262,462,188,170,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Ornithine' → CID 6262(기존 연결표 CID 389, 6262와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Orn,아미노산,species,6262;389,CIDm00000389,6262,462,188,170,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Ornithine' → CID 6262(기존 연결표 CID 389, 6262와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Phe,아미노산,strict,6140;994,CIDm00000994,6140,780,250,127,True,"PubChem 이름 검색어: 'L-Phenylalanine' → CID 6140(기존 연결표 CID 994, 6140와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Phe,아미노산,class,6140;994,CIDm00000994,6140,780,250,127,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Phenylalanine' → CID 6140(기존 연결표 CID 994, 6140와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Phe,아미노산,species,6140;994,CIDm00000994,6140,780,250,127,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Phenylalanine' → CID 6140(기존 연결표 CID 994, 6140와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Pro,아미노산,strict,145742;614,CIDm00000614,145742,533,221,128,True,"PubChem 이름 검색어: 'L-Proline' → CID 145742(기존 연결표 CID 614, 145742와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Pro,아미노산,class,145742;614,CIDm00000614,145742,533,221,128,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Proline' → CID 145742(기존 연결표 CID 614, 145742와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Pro,아미노산,species,145742;614,CIDm00000614,145742,533,221,128,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Proline' → CID 145742(기존 연결표 CID 614, 145742와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ser,아미노산,strict,5951;617,CIDm00000617,5951,623,223,126,True,"PubChem 이름 검색어: 'L-Serine' → CID 5951(기존 연결표 CID 617, 5951와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ser,아미노산,class,5951;617,CIDm00000617,5951,623,223,126,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Serine' → CID 5951(기존 연결표 CID 617, 5951와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ser,아미노산,species,5951;617,CIDm00000617,5951,623,223,126,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Serine' → CID 5951(기존 연결표 CID 617, 5951와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Thr,아미노산,strict,6288;205,CIDm00000205,6288,510,127,85,True,"PubChem 이름 검색어: 'L-Threonine' → CID 6288(기존 연결표 CID 205, 6288와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Thr,아미노산,class,6288;205,CIDm00000205,6288,510,127,85,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Threonine' → CID 6288(기존 연결표 CID 205, 6288와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Thr,아미노산,species,6288;205,CIDm00000205,6288,510,127,85,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Threonine' → CID 6288(기존 연결표 CID 205, 6288와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Trp,아미노산,strict,6305;1148,CIDm00001148,6305,645,221,98,True,"PubChem 이름 검색어: 'L-Tryptophan' → CID 6305(기존 연결표 CID 1148, 6305와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Trp,아미노산,class,6305;1148,CIDm00001148,6305,645,221,98,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Tryptophan' → CID 6305(기존 연결표 CID 1148, 6305와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Trp,아미노산,species,6305;1148,CIDm00001148,6305,645,221,98,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Tryptophan' → CID 6305(기존 연결표 CID 1148, 6305와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Tyr,아미노산,strict,6057;1153,CIDm00001153,6057,888,191,103,True,"PubChem 이름 검색어: 'L-Tyrosine' → CID 6057(기존 연결표 CID 1153, 6057와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Tyr,아미노산,class,6057;1153,CIDm00001153,6057,888,191,103,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Tyrosine' → CID 6057(기존 연결표 CID 1153, 6057와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Tyr,아미노산,species,6057;1153,CIDm00001153,6057,888,191,103,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Tyrosine' → CID 6057(기존 연결표 CID 1153, 6057와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Val,아미노산,strict,6287;1182,CIDm00001182,6287,472,176,99,True,"PubChem 이름 검색어: 'L-Valine' → CID 6287(기존 연결표 CID 1182, 6287와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Val,아미노산,class,6287;1182,CIDm00001182,6287,472,176,99,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Valine' → CID 6287(기존 연결표 CID 1182, 6287와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Val,아미노산,species,6287;1182,CIDm00001182,6287,472,176,99,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Valine' → CID 6287(기존 연결표 CID 1182, 6287와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Ac-Orn,생체아민 등,strict,439232,CIDm00000907,439232,122,3,2,True,PubChem 이름 검색어: 'N-Acetylornithine' → CID 439232(기존 연결표 CID 439232와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Ac-Orn,생체아민 등,class,439232,CIDm00000907,439232,122,3,2,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'N-Acetylornithine' → CID 439232(기존 연결표 CID 439232와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Ac-Orn,생체아민 등,species,439232,CIDm00000907,439232,122,3,2,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-Acetylornithine' → CID 439232(기존 연결표 CID 439232와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+ADMA,생체아민 등,strict,123831,CIDm00000501,123831,228,24,13,True,PubChem 이름 검색어: 'Asymmetric dimethylarginine' → CID 123831(기존 연결표 CID 123831와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+ADMA,생체아민 등,class,123831,CIDm00000501,123831,228,24,13,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Asymmetric dimethylarginine' → CID 123831(기존 연결표 CID 123831와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+ADMA,생체아민 등,species,123831,CIDm00000501,123831,228,24,13,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Asymmetric dimethylarginine' → CID 123831(기존 연결표 CID 123831와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Creatinine,생체아민 등,strict,588,CIDm00000588,588,564,59,10,True,PubChem 이름 검색어: 'Creatinine' → CID 588(기존 연결표 CID 588와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Creatinine,생체아민 등,class,588,CIDm00000588,588,564,59,10,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Creatinine' → CID 588(기존 연결표 CID 588와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Creatinine,생체아민 등,species,588,CIDm00000588,588,564,59,10,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Creatinine' → CID 588(기존 연결표 CID 588와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Kynurenine,생체아민 등,strict,161166;846,CIDm00000846,161166,204,36,12,True,"PubChem 이름 검색어: 'L-Kynurenine' → CID 161166(기존 연결표 CID 846, 161166와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Kynurenine,생체아민 등,class,161166;846,CIDm00000846,161166,204,36,12,True,"엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'L-Kynurenine' → CID 161166(기존 연결표 CID 846, 161166와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Kynurenine,생체아민 등,species,161166;846,CIDm00000846,161166,204,36,12,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'L-Kynurenine' → CID 161166(기존 연결표 CID 846, 161166와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택"
+Putrescine,생체아민 등,strict,1045,CIDm00001045,1045,219,39,16,True,PubChem 이름 검색어: 'Putrescine' → CID 1045(기존 연결표 CID 1045와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Putrescine,생체아민 등,class,1045,CIDm00001045,1045,219,39,16,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Putrescine' → CID 1045(기존 연결표 CID 1045와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Putrescine,생체아민 등,species,1045,CIDm00001045,1045,219,39,16,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Putrescine' → CID 1045(기존 연결표 CID 1045와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Sarcosine,생체아민 등,strict,1088,CIDm00001088,1088,404,49,18,True,PubChem 이름 검색어: 'Sarcosine' → CID 1088(기존 연결표 CID 1088와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Sarcosine,생체아민 등,class,1088,CIDm00001088,1088,404,49,18,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Sarcosine' → CID 1088(기존 연결표 CID 1088와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Sarcosine,생체아민 등,species,1088,CIDm00001088,1088,404,49,18,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Sarcosine' → CID 1088(기존 연결표 CID 1088와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Serotonin,생체아민 등,strict,5202,CIDm00005202,5202,685,425,402,True,PubChem 이름 검색어: 'Serotonin' → CID 5202(기존 연결표 CID 5202와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Serotonin,생체아민 등,class,5202,CIDm00005202,5202,685,425,402,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Serotonin' → CID 5202(기존 연결표 CID 5202와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Serotonin,생체아민 등,species,5202,CIDm00005202,5202,685,425,402,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Serotonin' → CID 5202(기존 연결표 CID 5202와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Spermidine,생체아민 등,strict,1102,CIDm00001102,1102,275,85,26,True,PubChem 이름 검색어: 'Spermidine' → CID 1102(기존 연결표 CID 1102와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Spermidine,생체아민 등,class,1102,CIDm00001102,1102,275,85,26,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Spermidine' → CID 1102(기존 연결표 CID 1102와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Spermidine,생체아민 등,species,1102,CIDm00001102,1102,275,85,26,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Spermidine' → CID 1102(기존 연결표 CID 1102와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Spermine,생체아민 등,strict,1103,CIDm00001103,1103,502,60,31,True,PubChem 이름 검색어: 'Spermine' → CID 1103(기존 연결표 CID 1103와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Spermine,생체아민 등,class,1103,CIDm00001103,1103,502,60,31,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Spermine' → CID 1103(기존 연결표 CID 1103와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Spermine,생체아민 등,species,1103,CIDm00001103,1103,502,60,31,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Spermine' → CID 1103(기존 연결표 CID 1103와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Taurine,생체아민 등,strict,1123,CIDm00001123,1123,671,73,38,True,PubChem 이름 검색어: 'Taurine' → CID 1123(기존 연결표 CID 1123와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Taurine,생체아민 등,class,1123,CIDm00001123,1123,671,73,38,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'Taurine' → CID 1123(기존 연결표 CID 1123와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+Taurine,생체아민 등,species,1123,CIDm00001123,1123,671,73,38,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'Taurine' → CID 1123(기존 연결표 CID 1123와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+lysoPC a C16:0,lysoPC,strict,460602,CIDs00460602,460602,23,1,0,True,16:0 고유 CID 460602(1-palmitoyl-sn-glycero-3-phosphocholine)를 묶음 확장 없이 사용. 기존 연결표 CID 86554는 PubChem 대표 이름이 'Lysolecithin'(lysoPC 종류 일반명)이라 제외
+lysoPC a C16:0,lysoPC,class,86554,CIDm00086554,86554,222,51,13,True,class 노드: lysophosphatidylcholine 종류로 취급. PubChem 검색어: 'lysolecithin'. 찾은 CID 86554 → CIDm00086554(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+lysoPC a C16:0,lysoPC,species,460602,CIDs00460602,460602,23,1,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | 16:0 고유 CID 460602(1-palmitoyl-sn-glycero-3-phosphocholine)를 묶음 확장 없이 사용. 기존 연결표 CID 86554는 PubChem 대표 이름이 'Lysolecithin'(lysoPC 종류 일반명)이라 제외
+lysoPC a C16:1,lysoPC,strict,24779461,CIDm05313980,24779461,0,0,0,True,PubChem 이름 검색어: '1-(9Z-hexadecenoyl)-sn-glycero-3-phosphocholine'
+lysoPC a C16:1,lysoPC,class,86554,CIDm00086554,86554,222,51,13,True,class 노드: lysophosphatidylcholine 종류로 취급. PubChem 검색어: 'lysolecithin'. 찾은 CID 86554 → CIDm00086554(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+lysoPC a C16:1,lysoPC,species,24779461,CIDm05313980,24779461,0,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: '1-(9Z-hexadecenoyl)-sn-glycero-3-phosphocholine'
+lysoPC a C17:0,lysoPC,strict,24779463,CIDm04430870,24779463,10,0,0,True,PubChem 이름 검색어: '1-heptadecanoyl-sn-glycero-3-phosphocholine'
+lysoPC a C17:0,lysoPC,class,86554,CIDm00086554,86554,222,51,13,True,class 노드: lysophosphatidylcholine 종류로 취급. PubChem 검색어: 'lysolecithin'. 찾은 CID 86554 → CIDm00086554(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+lysoPC a C17:0,lysoPC,species,24779463,CIDm04430870,24779463,10,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: '1-heptadecanoyl-sn-glycero-3-phosphocholine'
+lysoPC a C18:0,lysoPC,strict,497299,CIDm00086556,497299,232,7,1,True,PubChem 이름 검색어: '1-octadecanoyl-sn-glycero-3-phosphocholine' → CID 497299(기존 연결표 CID 497299와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+lysoPC a C18:0,lysoPC,class,497299,CIDm00086556,497299,232,7,1,True,엄격 결과 사용(단일 화합물에 ≥700 단백질 연결이 있음) | PubChem 이름 검색어: '1-octadecanoyl-sn-glycero-3-phosphocholine' → CID 497299(기존 연결표 CID 497299와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+lysoPC a C18:0,lysoPC,species,497299,CIDm00086556,497299,232,7,1,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: '1-octadecanoyl-sn-glycero-3-phosphocholine' → CID 497299(기존 연결표 CID 497299와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+lysoPC a C18:1,lysoPC,strict,16081932,CIDm00440164,16081932,120,8,4,True,PubChem 이름 검색어: '1-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine'
+lysoPC a C18:1,lysoPC,class,16081932,CIDm00440164,16081932,120,8,4,True,엄격 결과 사용(단일 화합물에 ≥700 단백질 연결이 있음) | PubChem 이름 검색어: '1-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine'
+lysoPC a C18:1,lysoPC,species,16081932,CIDm00440164,16081932,120,8,4,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: '1-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine'
+lysoPC a C18:2,lysoPC,strict,11005824,CIDm00440220,11005824,4,0,0,True,"PubChem 이름 검색어: '1-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine'"
+lysoPC a C18:2,lysoPC,class,86554,CIDm00086554,86554,222,51,13,True,class 노드: lysophosphatidylcholine 종류로 취급. PubChem 검색어: 'lysolecithin'. 찾은 CID 86554 → CIDm00086554(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+lysoPC a C18:2,lysoPC,species,11005824,CIDm00440220,11005824,4,0,0,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: '1-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine'"
+lysoPC a C20:3,lysoPC,strict,52924055,CIDm52924055,52924055,0,0,0,True,PubChem 이름 검색어: 'LysoPC(20:3)'
+lysoPC a C20:3,lysoPC,class,86554,CIDm00086554,86554,222,51,13,True,class 노드: lysophosphatidylcholine 종류로 취급. PubChem 검색어: 'lysolecithin'. 찾은 CID 86554 → CIDm00086554(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+lysoPC a C20:3,lysoPC,species,52924055,CIDm52924055,52924055,0,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'LysoPC(20:3)'
+lysoPC a C20:4,lysoPC,strict,24779476,CIDm05314001,24779476,0,0,0,True,"PubChem 이름 검색어: '1-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine'"
+lysoPC a C20:4,lysoPC,class,86554,CIDm00086554,86554,222,51,13,True,class 노드: lysophosphatidylcholine 종류로 취급. PubChem 검색어: 'lysolecithin'. 찾은 CID 86554 → CIDm00086554(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+lysoPC a C20:4,lysoPC,species,24779476,CIDm05314001,24779476,0,0,0,True,"엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: '1-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine'"
+PC aa C28:1,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C28:1,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C28:1,PC (diacyl),species,,,,0,0,0,False,대표 분자종 14:0/14:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-tetradecanoyl-2-(9Z-tetradecenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC aa C30:0,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C30:0,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C30:0,PC (diacyl),species,24778679,,,0,0,0,False,대표 분자종 16:0/14:0(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-tetradecanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C32:0,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C32:0,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C32:0,PC (diacyl),species,452110,CIDm00006138,452110,145,19,11,True,"대표 분자종 16:0/16:0(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1,2-dihexadecanoyl-sn-glycero-3-phosphocholine'"
+PC aa C32:1,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C32:1,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C32:1,PC (diacyl),species,6443788,,,0,0,0,False,대표 분자종 16:0/16:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(9Z-hexadecenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C32:3,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C32:3,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C32:3,PC (diacyl),species,24778625,,,0,0,0,False,"대표 분자종 14:0/18:3(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-tetradecanoyl-2-(9Z,12Z,15Z-octadecatrienoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C34:1,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C34:1,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C34:1,PC (diacyl),species,5497103,CIDm00065167,5497103,170,7,2,True,대표 분자종 16:0/18:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine'
+PC aa C34:2,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C34:2,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C34:2,PC (diacyl),species,,,,0,0,0,False,대표 분자종 16:0/18:2: 찾은 번호 CIDm00122218가 class 노드와 같아(종류 일반명으로 등록된 번호) 분자종 고유 번호 없음으로 처리
+PC aa C34:3,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C34:3,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C34:3,PC (diacyl),species,24778702,CIDm05313195,24778702,0,0,0,True,"대표 분자종 16:0/18:3(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(9Z,12Z,15Z-octadecatrienoyl)-sn-glycero-3-phosphocholine'"
+PC aa C34:4,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C34:4,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C34:4,PC (diacyl),species,24778634,,,0,0,0,False,"대표 분자종 14:0/20:4(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-tetradecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C36:0,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C36:0,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C36:0,PC (diacyl),species,24778711,,,0,0,0,False,대표 분자종 16:0/20:0(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-eicosanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C36:1,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C36:1,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C36:1,PC (diacyl),species,52922418,,,0,0,0,False,대표 분자종 16:0/20:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(11Z-eicosenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C36:2,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C36:2,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C36:2,PC (diacyl),species,52922420,,,0,0,0,False,"대표 분자종 16:0/20:2(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(11Z,14Z-eicosadienoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C36:3,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C36:3,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C36:3,PC (diacyl),species,24778719,CIDm05313216,24778719,0,0,0,True,"대표 분자종 16:0/20:3(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(8Z,11Z,14Z-eicosatrienoyl)-sn-glycero-3-phosphocholine'"
+PC aa C36:4,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C36:4,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C36:4,PC (diacyl),species,10747814,CIDm00122290,10747814,40,3,1,True,"대표 분자종 16:0/20:4(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine'"
+PC aa C36:5,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C36:5,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C36:5,PC (diacyl),species,24778723,,,0,0,0,False,"대표 분자종 16:0/20:5(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(5Z,8Z,11Z,14Z,17Z-eicosapentaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C36:6,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C36:6,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C36:6,PC (diacyl),species,24778639,,,0,0,0,False,"대표 분자종 14:0/22:6(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-tetradecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C38:0,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C38:0,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C38:0,PC (diacyl),species,24778726,,,0,0,0,False,대표 분자종 16:0/22:0(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-docosanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C38:1,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C38:1,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C38:1,PC (diacyl),species,24778728,CIDm05313230,24778728,0,0,0,True,대표 분자종 16:0/22:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(13Z-docosenoyl)-sn-glycero-3-phosphocholine'
+PC aa C38:3,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C38:3,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C38:3,PC (diacyl),species,24778857,,,0,0,0,False,"대표 분자종 18:0/20:3(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecanoyl-2-(8Z,11Z,14Z-eicosatrienoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C38:4,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C38:4,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C38:4,PC (diacyl),species,24778732,,,0,0,0,False,"대표 분자종 16:0/22:4(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(7Z,10Z,13Z,16Z-docosatetraenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C38:5,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C38:5,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C38:5,PC (diacyl),species,24778737,,,0,0,0,False,"대표 분자종 16:0/22:5(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(7Z,10Z,13Z,16Z,19Z-docosapentaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C38:6,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C38:6,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C38:6,PC (diacyl),species,6441886,CIDm00173679,6441886,14,0,0,True,"대표 분자종 16:0/22:6(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine'"
+PC aa C40:1,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C40:1,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C40:1,PC (diacyl),species,24778745,,,0,0,0,False,대표 분자종 16:0/24:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-(15Z-tetracosenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C40:2,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C40:2,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C40:2,PC (diacyl),species,,,,0,0,0,False,대표 분자종 18:1/22:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-9Z-octadecenoyl-2-(13Z-docosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC aa C40:3,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C40:3,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C40:3,PC (diacyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC aa C40:4,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C40:4,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C40:4,PC (diacyl),species,24778868,,,0,0,0,False,"대표 분자종 18:0/22:4(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecanoyl-2-(7Z,10Z,13Z,16Z-docosatetraenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C40:5,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C40:5,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C40:5,PC (diacyl),species,24778873,,,0,0,0,False,"대표 분자종 18:0/22:5(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecanoyl-2-(7Z,10Z,13Z,16Z,19Z-docosapentaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC aa C40:6,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C40:6,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C40:6,PC (diacyl),species,24778876,CIDm05313405,24778876,21,0,0,True,"대표 분자종 18:0/22:6(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine'"
+PC aa C42:0,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C42:0,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C42:0,PC (diacyl),species,24778749,,,0,0,0,False,대표 분자종 16:0/26:0(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecanoyl-2-hexacosanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C42:1,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C42:1,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C42:1,PC (diacyl),species,24778881,,,0,0,0,False,대표 분자종 18:0/24:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecanoyl-2-(15Z-tetracosenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC aa C42:2,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C42:2,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C42:2,PC (diacyl),species,,,,0,0,0,False,대표 분자종 18:1/24:1(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-9Z-octadecenoyl-2-(15Z-tetracosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC aa C42:4,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C42:4,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C42:4,PC (diacyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC aa C42:5,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C42:5,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C42:5,PC (diacyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC aa C42:6,PC (diacyl),strict,,,,0,0,0,False,단일 화합물 없음: 사슬 2개의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)
+PC aa C42:6,PC (diacyl),class,16213884;5287971;122218;6021688,CIDm00122218,16213884,68,29,15,True,"class 노드: phosphatidylcholine(diacyl PC) 종류로 취급. PubChem 검색어: '1,2-diacyl-sn-glycero-3-phosphocholine'. 찾은 CID 16213884 → CIDm00122218(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)"
+PC aa C42:6,PC (diacyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1에 16:0→18:0→18:1→14:0 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C30:0,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C30:0,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C30:0,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-16:0/14:0(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-tetradecanoyl-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C32:1,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C32:1,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C32:1,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-16:0/16:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(9Z-hexadecenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C32:2,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C32:2,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C32:2,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-18:1/14:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-(9Z-octadecenyl)-2-(9Z-tetradecenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C34:0,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C34:0,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C34:0,PC (acyl-alkyl),species,11803170,,,0,0,0,False,대표 분자종 O-16:0/18:0(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-octadecanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC ae C34:1,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C34:1,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C34:1,PC (acyl-alkyl),species,24779266,CIDm00656798,24779266,0,0,0,True,대표 분자종 O-16:0/18:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine'
+PC ae C34:2,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C34:2,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C34:2,PC (acyl-alkyl),species,187672,,,0,0,0,False,"대표 분자종 O-16:0/18:2(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C34:3,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C34:3,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C34:3,PC (acyl-alkyl),species,24779294,,,0,0,0,False,"대표 분자종 O-16:0/18:3(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(9Z,12Z,15Z-octadecatrienoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C36:0,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C36:0,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C36:0,PC (acyl-alkyl),species,24779297,,,0,0,0,False,대표 분자종 O-16:0/20:0(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-eicosanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC ae C36:1,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C36:1,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C36:1,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-16:0/20:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(11Z-eicosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C36:2,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C36:2,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C36:2,PC (acyl-alkyl),species,,,,0,0,0,False,"대표 분자종 O-16:0/20:2(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(11Z,14Z-eicosadienoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함"
+PC ae C36:3,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C36:3,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C36:3,PC (acyl-alkyl),species,16759365,,,0,0,0,False,"대표 분자종 O-16:0/20:3(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(8Z,11Z,14Z-eicosatrienoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C36:4,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C36:4,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C36:4,PC (acyl-alkyl),species,6443139,,,0,0,0,False,"대표 분자종 O-16:0/20:4(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C36:5,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C36:5,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C36:5,PC (acyl-alkyl),species,10485310,,,0,0,0,False,"대표 분자종 O-16:0/20:5(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(5Z,8Z,11Z,14Z,17Z-eicosapentaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C38:0,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C38:0,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C38:0,PC (acyl-alkyl),species,24779301,,,0,0,0,False,대표 분자종 O-16:0/22:0(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-docosanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC ae C38:1,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C38:1,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C38:1,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-16:0/22:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(13Z-docosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C38:2,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C38:2,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C38:2,PC (acyl-alkyl),species,,,,0,0,0,False,"대표 분자종 O-18:0/20:2(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecyl-2-(11Z,14Z-eicosadienoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함"
+PC ae C38:3,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C38:3,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C38:3,PC (acyl-alkyl),species,,,,0,0,0,False,"대표 분자종 O-18:0/20:3(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecyl-2-(8Z,11Z,14Z-eicosatrienoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함"
+PC ae C38:4,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C38:4,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C38:4,PC (acyl-alkyl),species,,,,0,0,0,False,"대표 분자종 O-16:0/22:4(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(7Z,10Z,13Z,16Z-docosatetraenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함"
+PC ae C38:5,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C38:5,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C38:5,PC (acyl-alkyl),species,24779306,,,0,0,0,False,"대표 분자종 O-16:0/22:5(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(7Z,10Z,13Z,16Z,19Z-docosapentaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C38:6,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C38:6,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C38:6,PC (acyl-alkyl),species,16759366,,,0,0,0,False,"대표 분자종 O-16:0/22:6(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C40:1,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C40:1,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C40:1,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-16:0/24:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-(15Z-tetracosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C40:2,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C40:2,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C40:2,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-18:1/22:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-(9Z-octadecenyl)-2-(13Z-docosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C40:3,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C40:3,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C40:3,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C40:4,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C40:4,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C40:4,PC (acyl-alkyl),species,,,,0,0,0,False,"대표 분자종 O-18:0/22:4(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecyl-2-(7Z,10Z,13Z,16Z-docosatetraenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함"
+PC ae C40:5,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C40:5,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C40:5,PC (acyl-alkyl),species,24779340,,,0,0,0,False,"대표 분자종 O-18:0/22:5(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecyl-2-(7Z,10Z,13Z,16Z,19Z-docosapentaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C40:6,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C40:6,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C40:6,PC (acyl-alkyl),species,24779341,,,0,0,0,False,"대표 분자종 O-18:0/22:6(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecyl-2-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음"
+PC ae C42:0,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C42:0,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C42:0,PC (acyl-alkyl),species,145717949,,,0,0,0,False,대표 분자종 O-16:0/26:0(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-hexadecyl-2-hexacosanoyl-sn-glycero-3-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+PC ae C42:1,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C42:1,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C42:1,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-18:0/24:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-octadecyl-2-(15Z-tetracosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C42:2,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C42:2,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C42:2,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종 O-18:1/24:1(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택). PubChem 검색어(체계명): '1-(9Z-octadecenyl)-2-(15Z-tetracosenoyl)-sn-glycero-3-phosphocholine' → PubChem에서 찾지 못함
+PC ae C42:3,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C42:3,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C42:3,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C42:4,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C42:4,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C42:4,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C42:5,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C42:5,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C42:5,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C44:3,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C44:3,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C44:3,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C44:4,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C44:4,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C44:4,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C44:5,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C44:5,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C44:5,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+PC ae C44:6,PC (acyl-alkyl),strict,,,,0,0,0,False,"단일 화합물 없음: 사슬 2개(에테르 1, 에스터 1)의 탄소·이중결합 합으로 측정된 값(여러 분자의 합)"
+PC ae C44:6,PC (acyl-alkyl),class,,,,0,0,0,False,"class 노드 없음: ether PC(plasmalogen) 종류를 나타내는 검색어('plasmenylcholine', '1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine', '1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phosphocholine', 'plasmalogen') 중 STITCH에 있는 화합물 없음"
+PC ae C44:6,PC (acyl-alkyl),species,,,,0,0,0,False,대표 분자종을 정할 수 없음(규칙: sn-1 에테르 사슬을 O-16:0→O-18:0→O-18:1 순으로 놓고 나머지 사슬이 지방산 목록에 있으면 선택. 맞는 조합 없음)
+SM (OH) C14:1,SM (hydroxy),strict,,,,0,0,0,False,단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C14:1,SM (hydroxy),class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM (OH) C14:1,SM (hydroxy),species,,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | 단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C16:1,SM (hydroxy),strict,,,,0,0,0,False,단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C16:1,SM (hydroxy),class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM (OH) C16:1,SM (hydroxy),species,,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | 단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C22:1,SM (hydroxy),strict,,,,0,0,0,False,단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C22:1,SM (hydroxy),class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM (OH) C22:1,SM (hydroxy),species,,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | 단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C22:2,SM (hydroxy),strict,,,,0,0,0,False,단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C22:2,SM (hydroxy),class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM (OH) C22:2,SM (hydroxy),species,,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | 단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C24:1,SM (hydroxy),strict,,,,0,0,0,False,단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM (OH) C24:1,SM (hydroxy),class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM (OH) C24:1,SM (hydroxy),species,,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | 단일 화합물 없음: 수산화 위치가 정해지지 않은 수산화 SM
+SM C16:0,SM,strict,9939941,CIDm04195689,9939941,35,0,0,True,PubChem 이름 검색어: 'N-hexadecanoylsphingosine-1-phosphocholine'
+SM C16:0,SM,class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM C16:0,SM,species,9939941,CIDm04195689,9939941,35,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-hexadecanoylsphingosine-1-phosphocholine'
+SM C16:1,SM,strict,52931145,,,0,0,0,False,PubChem 이름 검색어: 'N-(9Z-hexadecenoyl)-sphing-4-enine-1-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+SM C16:1,SM,class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM C16:1,SM,species,52931145,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-(9Z-hexadecenoyl)-sphing-4-enine-1-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+SM C18:0,SM,strict,6453725,CIDm00005260,6453725,16,0,0,True,PubChem 이름 검색어: 'N-octadecanoylsphingosine-1-phosphocholine'
+SM C18:0,SM,class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM C18:0,SM,species,6453725,CIDm00005260,6453725,16,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-octadecanoylsphingosine-1-phosphocholine'
+SM C18:1,SM,strict,6443882,CIDm00194778,6443882,4,0,0,True,PubChem 이름 검색어: 'N-(9Z-octadecenoyl)-sphingosine-1-phosphocholine'
+SM C18:1,SM,class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM C18:1,SM,species,6443882,CIDm00194778,6443882,4,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-(9Z-octadecenoyl)-sphingosine-1-phosphocholine'
+SM C24:0,SM,strict,44260127,CIDm05283595,44260127,11,0,0,True,PubChem 이름 검색어: 'N-tetracosanoylsphingosine-1-phosphocholine'
+SM C24:0,SM,class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM C24:0,SM,species,44260127,CIDm05283595,44260127,11,0,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-tetracosanoylsphingosine-1-phosphocholine'
+SM C24:1,SM,strict,44260126,CIDm05283594,44260126,9,1,0,True,PubChem 이름 검색어: 'N-(15Z-tetracosenoyl)-sphing-4-enine-1-phosphocholine'
+SM C24:1,SM,class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM C24:1,SM,species,44260126,CIDm05283594,44260126,9,1,0,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-(15Z-tetracosenoyl)-sphing-4-enine-1-phosphocholine'
+SM C26:1,SM,strict,44260128,,,0,0,0,False,PubChem 이름 검색어: 'N-(17Z-hexacosenoyl)-sphingosine-1-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+SM C26:1,SM,class,44176376,CIDm24848925,44176376,353,30,19,True,class 노드: sphingomyelin 종류로 취급. PubChem 검색어: 'sphingomyelins'. 찾은 CID 44176376 → CIDm24848925(이 계열 후보 중 ≥700 단백질 연결이 가장 많음)
+SM C26:1,SM,species,44260128,,,0,0,0,False,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'N-(17Z-hexacosenoyl)-sphingosine-1-phosphocholine' → 이 CID(와 입체이성질체)가 STITCH에 없음
+H1,헥소스,strict,5793;206,CIDm00000206,5793,2255,1149,573,True,PubChem 이름 검색어: 'D-Glucose' → CID 5793(기존 연결표 CID 206와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+H1,헥소스,class,5793;206,CIDm00000206,5793,2255,1149,573,True,엄격 결과 사용(지질이 아니라 class 노드 대상 아님) | PubChem 이름 검색어: 'D-Glucose' → CID 5793(기존 연결표 CID 206와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
+H1,헥소스,species,5793;206,CIDm00000206,5793,2255,1149,573,True,엄격 결과 사용(대표 분자종은 PC aa·PC ae에만 적용) | PubChem 이름 검색어: 'D-Glucose' → CID 5793(기존 연결표 CID 206와 같은 분자). 이 번호들과 같은 분자의 다른 레코드 중에서 STITCH ID 선택
