@@ -5,6 +5,9 @@ data/external/*
 !data/**/.gitkeep
 resources/codebook/*
 !resources/codebook/.gitkeep
+# 논문 PDF(저작권 자료)
+resources/papers/*
+!resources/papers/.gitkeep
 # 개인 단위 예측값이 들어갈 수 있는 결과물
 results/*
 !results/.gitkeep
